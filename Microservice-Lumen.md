@@ -12,6 +12,8 @@ second step install Docker compose ([official guide](https://docs.docker.com/com
 
 `docker-compose up -d`
 
+`cp .env.example .env` (for lumen configuration)
+
 `docker-compose exec app php artisan migrate:install`
 
 `docker-compose exec app php artisan db:seed`
