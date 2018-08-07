@@ -16,18 +16,19 @@ It implements base services for API controller, response and helpers.
 
 `docker-compose exec app php artisan create:api_controller` (if use docker)
 
-Il controller verrà creato nella cartella App\v1 di default ed implementerà già le funzioni CRUD e sara fornito di tutte le estensioni necessarie. Saranno disponibili tre Servizi di base:
-* **Response Service** _(App\Service\ResponseService)_ che implementa le funzioni di risposta di errore, successo e custom
+The controller will be created in the default folder App\v1  and will already feature CRUD functions and
+all needed extensions. There will be three base Services available:
+* **Response Service** _(App\Service\ResponseService)_  that implements error, success and custom response functions
 
 `$this->response` ex.`$this->response->error("notFound");`
-* **Api Service** _(App\Service\ApiService)_ che implementa di base la funzione di transform per gestire gli item, le collection e i paginate.
+* **Api Service** _(App\Service\ApiService)_  that implements out of the box transform function to handle items, collections and paginates.
 
 `$this->api`
-* **Helpers Service** _(App\Service\ResponseService)_ che utilizza i traits helpers di Dingo di base
+* **Helpers Service** _(App\Service\ResponseService)_ that uses Dingo's base traits helpers
 
 `$this->helpers`
 
-* **Request** _(Classe Lumen)_ ti permette di gestire le request effettuate al controller relativo.
+* **Request** _(Classe Lumen)_ that allows you to handle requests done to the relative controller
 
 `$this->request`
 
@@ -37,7 +38,10 @@ Il controller verrà creato nella cartella App\v1 di default ed implementerà gi
 
 `docker-compose exec app php artisan create:repository` (if use docker)
 
-Il repository verrà creato nella cartella App\Repositories di default ed estenderà la classe astratta con già le funzioni CRUD e potrai creare al suo interno metodi appositi per la business logic, sarà già collegato al modello da te scelto in fase di creazione. Sara disponibile il Servizo di base:
+The repository will be created in the default App\Repositories folder and will extend the abstract class with
+CRUD functions already in place, and you can create specific methods for business logic in it, and
+will be linked to the model choosen at building phase from you. There will be available the base
+Service:
 * **Response Service** _(App\Service\ResponseService)_
 
 ### Transformers
@@ -46,7 +50,9 @@ Il repository verrà creato nella cartella App\Repositories di default ed estend
 
 `docker-compose exec app php artisan create:transformers` (if use docker)
 
-Il transformer verrà creato nella cartella App\Transformers di default ed estenderà la classe astratta con già le funzioni per poter manipolare i dati di ritorno. Nel transformer potrai creare funzioni per includere dati correlati ai principali, e decidere se includerli o no nella risposta.
+The transformer will be created in the deafult App\Transformers folder and will extend the abstract class with
+methods to manipulate returning data. Inside it you can create functions to include data linked to
+primary ones and decide to include them or not inside the response.
 
 `$this->api->transform("collection", $users, new UserTransformer);` (in controller method call function api service that use transformer)
 
