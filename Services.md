@@ -1,3 +1,5 @@
+I servizi base di _**Microservice Lumen**_ sono registrati ne `AppServiceProvider` che di default è registrato nel file bootstrap.php
+
 ### ApiService
 E' il servizio che viene utilizzato dai ApiController per la gestione di funzioni correlate con le api, implementa di default la funzione `transform` che permette di manipolare i dati attraverso i trasformatori.
 In questo servizio di base potete inserire tutte le funzioni inerenti alle api che possono servire alla vostra app.
