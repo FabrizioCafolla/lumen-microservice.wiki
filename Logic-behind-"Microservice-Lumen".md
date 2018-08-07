@@ -1,10 +1,12 @@
 ## Why use it?
-**_Microservice Lumen_** ti permette di partire con una base solida per la costruzione del tuo back end, attraverso l'utilizzo di package, di servizi e pattern potrai implementare la tua app in modo facile ed efficiente.
-
-Con questo framework potrai implementare le tue Api REST in pochi passi utilizzando comandi artisan per creare il Controller, il Repository collegato al modello dati e il Transformer per la visualizzazione dei dati. 
-
-Il microservizio comunica con l'esterno attraverso chiamate api http con autenticazione JWT (token stateless).
-Implementa servizi base per gli api controller, per le response, e gli helpers.
+**_Microservice Lumen_** allows you to start from a solid foundation to build your backend.
+Using packages, services and patterns you'll be able to implement your app in an easy and
+efficient way.
+With this framework you can build your REST API in a few steps using artisan commands to
+create the Controller, the Repository linked to the data model and the Trasformer for data display.
+The microservice communicates with the outside through HTTP API calls with JWT authentication
+(stateless token).
+It implements base services for API controller, response and helpers.
  
 ![](https://github.com/FabrizioCafolla/microservice-lumen/blob/master/Microservice%20Lumen.png)
 ***
