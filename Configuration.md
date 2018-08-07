@@ -31,3 +31,7 @@ Furthermore imports needed configurations to make the system functional and midd
 Route management is delegated to [dingo/api](https://github.com/dingo/api) packet that allows through intuitive modules to create
 versioned routes, middleware, names etc.. In addition it offers functions for response handling,
 and transform (function then used through ApiService)
+
+**app/Helpers/Alias**
+
+This file contains aliases for managing class Facades and is loaded by `compose.json` into the pre-autoload
