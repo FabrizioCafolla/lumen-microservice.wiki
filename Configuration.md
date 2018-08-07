@@ -1,28 +1,33 @@
-Microservice Lumen implementa vari pacchetti per la gestione di ambiti diversi. Il `.env` è un file molto importante che contiene le configurazioni dei package utilizzati.
+**_Microservice Lumen_** implements various packages for managing different areas. The `.env` is a very
+important file that contains configurations of used packages.
 
 **app/bootstrap.php**
 
-E' predisposto per registrare i ServiceProvider che permettono di utilizzare tutte le funzionalità di _Microservice Lumen_
+Is predisposed to register Service Providers that allow to use every Microservice Lumen's
+functionality
 
-Registrazione servizio dingo + JWT per l'auth delle rotte
+Dingo's service registration + JWT for routes auth 
 `$app->register(App\Providers\AuthServiceProvider::class);`
 
-Provider per il pacchetto JWT
+JWT package provider
 `$app->register(Tymon\JWTAuth\Providers\LumenServiceProvider::class);`
 
-Provider per l'utilizzo del filesystem
+Filesystem usage provider
 `$app->register(Illuminate\Filesystem\FilesystemServiceProvider::class);`
 
-Provider per il pacchetto dingo
+Dingo package provider
 `$app->register(Dingo\Api\Provider\LumenServiceProvider::class);`
 
-Registrazione servizi base di microservice lumen
+Microservice Lumen base services registration
 `$app->register(App\Providers\AppServiceProvider::class);`
 
-**Importante**: se dovete aggiungere nuovi servizi inseriteli nel AppServiceProvider, a meno che non sia necessaria una separazione logica.
+**Important**:  if you have to add new services, add them into `AppServiceProvider`, unless there is a need for a logic
+split. 
 
-Inoltre importa le configurazioni necessarie al sistema per funzionare.
+Furthermore imports needed configurations to make the system functional and middleware registration.
 
 **routes/web.php**
 
-La gestione delle `route` è demandata la pacchetto [dingo/api](https://github.com/dingo/api) che permette tramite metodi intuitivi di creare rotte con versioni, middleware, name etc.. Inoltre offre funzioni per la gestione delle response, e dei transform (funzione poi utilizzata tramite l'ApiService)
+Route management is delegated to [dingo/api](https://github.com/dingo/api) packet that allows through intuitive modules to create
+versioned routes, middleware, names etc.. In addition it offers functions for response handling,
+and transform (function then used through ApiService)
