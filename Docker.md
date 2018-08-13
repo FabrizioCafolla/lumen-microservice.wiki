@@ -4,7 +4,9 @@ L'utilizzo di Docker permette una scalabilità orizzontale e facilità l'avvio d
 
 ### docker-compose.yml
 
-E' il file che permette di lanciare 
+E' il file che permette di lanciare i container prendendo le configurazione dalla cartella sopraindicata.
+
+### Docker & docker-compose install
 
 first step install Docker version 18.03.0-ce ([official guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)), and install Git.
 
