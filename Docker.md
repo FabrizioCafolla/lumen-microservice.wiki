@@ -10,5 +10,5 @@ E' il file che permette di lanciare i container prendendo le configurazione dall
 
 first step install Docker version 18.03.0-ce ([official guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)), and install Git.
 
-second step install Docker compose ([official guide](https://docs.docker.com/compose/install/#install-compose))
+second step install docker-compose version 1.22 ([official guide](https://docs.docker.com/compose/install/#install-compose))
 
