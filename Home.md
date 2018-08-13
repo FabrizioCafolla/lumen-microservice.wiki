@@ -7,3 +7,4 @@ Welcome to the microservice-lumen wiki!
 5. [Authentication](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Authentication)
 6. [Roles & Permissions](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Roles-and-Permissions)
 7. [Docker & install](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Docker)
+8. [Cache: File & Redis](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Cache:-File-&-Redis)
