@@ -18,3 +18,7 @@ Example use of the method for the assignment to a user of roles and permissions 
 
 
 _**ACLAbstract** is the abstract class that is extended by ACL services. In this class the classes provided by the laravel-permissions package are instantiated and the response service is used._
+
+### Middleware
+
+[Middleware role and permissions](https://github.com/spatie/laravel-permission#using-a-middleware) used official guide
