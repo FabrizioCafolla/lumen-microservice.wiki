@@ -1,4 +1,4 @@
-Roles and permissions are ready for use because the `spatie/laravel-permission` package has already been configured, and two ACL services have been created, to simplify and divide access logics.
+Roles and permissions are ready for use because the [`spatie/laravel-permission`](https://github.com/spatie/laravel-permission) package has already been configured, and two ACL services have been created, to simplify and divide access logics.
 
 ### AdminACLService
 
