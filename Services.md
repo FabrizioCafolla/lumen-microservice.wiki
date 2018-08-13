@@ -1,15 +1,19 @@
-I servizi base di _**Microservice Lumen**_ sono registrati ne `AppServiceProvider` che di default è registrato nel file bootstrap.php
+_**Microservice Lumen's**_ base services are registered into AppServiceProvider which is registered
+into `bootstrap.php` file by default.
 
 ### ApiService
-E' il servizio che viene utilizzato dai ApiController per la gestione di funzioni correlate con le api, implementa di default la funzione `transform` che permette di manipolare i dati attraverso i trasformatori.
-In questo servizio di base potete inserire tutte le funzioni inerenti alle api che possono servire alla vostra app.
+It is the service used by ApiControllers fo managing functions related with APIs, implements the
+transform function by default which enables you to manipulate data through transformers.
+Into this base service you can inject every api's related functions that can be useful for your app.
 
 ### ResponseService
-Il servizio di response implementa funzioni di risposta standard JSON, con tre metodi di default `success` `error` `custom` che ti permettono di rispondere in maniera omogenea in ogni parte del sistema.
-Potete aggiungere altri metodi di risposta personalizzati per ogni esigenza.
+The response service implements JSON standard response functions, with three default methods `success` `error` `custom` that allow you to respond in an homogeneous way in every part of the system.
+You can add other custom response methods for every need.
 
 ### HelpersService
-Servizio che fornisce gli helpers di Dingo per default, ma ovviamente, possono essere aggiunti tutti quei metodi e proprietà che sono utili al fine dell'app che state implementando.
+Service that provides Dingo's helpers by default, but of course, all those methods and properties
+that are useful for the app you are implementing can be added.
  
 ### AuthService
-Servizio di autenticazione utente, implementa funzioni di login e registrazione utilizzando lo UserRepository e [JWT auth](https://jwt.io/introduction/) per autenticare le chiamate HTTP con un token che contiene le informazioni necessaria.
+User authentication service, implements login and registration functions using the UserRepository
+and [JWT auth](https://jwt.io/introduction/) for authenticating HTTP calls with a token which contains needed informations.
