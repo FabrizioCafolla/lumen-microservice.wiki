@@ -8,7 +8,7 @@ login
 register
 `/api/auth/register`
 
-file **routes/web.php**
+**routes/web.php**
 
 `$api->post('auth/login', 'App\Api\v1\AuthController@authenticate');`
 
@@ -18,11 +18,11 @@ Per quanto riguarda la restrizione d'accesso alle rotte è disponibile di defaul
 
 Se si vogliono proteggere i controller attraverso la funzione `__construct()` basta inserire al suo interno `$this->middleware('api.auth');` o se abilitato `api.jwt`.
 
-file **AuthController**
+**AuthController**
 
 E' il controller che permette di gestire l'autenticazione, di default ha due metodi `login` e `register`, ma potrai aggiungere metodi personalizzati. Vieni utilizzato `AuthService` per implementare le funzioni necessarie all'autenticazione e al recupero delle informazione dal token JWT.
 
-file **AuthService**
+**AuthService**
 
-E' il servizio di riferimento per il l'auth e permette ti effettuare le operazioni necessarie attraverso le classi del pachetto `tymon/jwt-auth` e il repository dell'utente. Se devi aggiungere metodi per la gestione del token relativi all'autenticazione li dovresti inserire in questo file e poi richiamare nel `AuthController`
+E' il servizio di riferimento per l'auth e permette di effettuare le operazioni necessarie attraverso le classi del pachetto `tymon/jwt-auth` e il repository dell'utente. Se devi aggiungere metodi per la gestione del token relativi all'autenticazione li dovresti inserire in questo file e poi richiamare nel `AuthController`
 
