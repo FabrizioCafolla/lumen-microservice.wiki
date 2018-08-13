@@ -3,3 +3,4 @@
 3. [Configuration](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Configuration)
 4. [Services](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Services)
 5. [Authentication](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Authentication)
+6. [Authentication](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Roles-and-Permissions)
