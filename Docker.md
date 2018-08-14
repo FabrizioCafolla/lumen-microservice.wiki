@@ -12,3 +12,4 @@ first step install Docker version 18.03.0-ce ([official guide](https://docs.dock
 
 second step install docker-compose version 1.22.0 ([official guide](https://docs.docker.com/compose/install/#install-compose))
 
+**_If you start the MySQL and Redis containers, a folder will be created in the root directory called `image` and it will contain the data of the db in local_**
