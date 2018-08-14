@@ -14,4 +14,7 @@
 
 `docker-compose exec app php artisan db:seed`
 
+`docker-compose exec app php artisan jwt:secret`
+
+
 [**Install docker guide**](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Docker)
