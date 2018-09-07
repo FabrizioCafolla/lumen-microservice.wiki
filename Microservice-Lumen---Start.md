@@ -10,7 +10,7 @@
 
 `cp .env.example .env` (for lumen configuration)
 
-`docker-compose exec app php artisan migrate:install`
+`docker-compose exec app php artisan migrate`
 
 `docker-compose exec app php artisan db:seed`
 
