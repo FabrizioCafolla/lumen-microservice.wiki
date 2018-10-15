@@ -1,13 +1,13 @@
-## Why use it?
-**_Microservice Lumen_** allows you to start from a solid foundation to build your backend.
-Using packages, services and patterns you'll be able to implement your app in an easy and
-efficient way.
-With this framework you can build your REST API in a few steps using artisan commands to
-create the Controller, the Repository linked to the data model and the Trasformer for data display.
-The microservice communicates with the outside through HTTP API calls with JWT authentication
-(stateless token).
-It implements base services for API controller, response and helpers.
- 
+## Microservice Lumen, cos'è?
+E' un micro servizio per la gestione delle REST API. Uno starter pack per sviluppare la tua applicazione backend partendo da una base solida. Il suo utilizzo principale è ovviamente orientato alla creazione di API per la gestione di un qualsiasi servizio di forntend, inoltre, è predisposto per la gestione di applicazioni microservice oriented questo vuol dire che con gli strumenti che sono messi a tua disposizione è facile implementare microservizi e creare i relativi docker container da caricare su DockerHub, Amazon ECR, Google e Azure Container Registry, per poi essere pronti all'uso con servizi come Amazon ECS, Google Kubernetes Engine etc..  
+
+**Perchè utilizzarlo?**
+Semplice, grazie ai servizi implementati tra cui: 
+Docker e docker-compose per la gestione dei container in ambiente di produzione o di sviluppo; 
+Servizi per gestire al meglio Response, ACL, Log e Cache;
+Servizio di autenticazione JWT con annessi metodi di gestione dell'utente; 
+Configurazione del kernel e del caricamento dell'applicazione.
+
 ![](https://github.com/FabrizioCafolla/microservice-lumen/blob/master/Microservice%20Lumen.png)
 ***
 
