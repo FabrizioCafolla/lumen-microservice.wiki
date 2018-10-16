@@ -1,5 +1,3 @@
-## Welcome to the Microservice-Lumen wiki!
-
 ### Start code
 
 `cd /microservice-lumen`
