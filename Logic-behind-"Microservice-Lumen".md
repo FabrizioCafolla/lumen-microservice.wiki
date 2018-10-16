@@ -14,7 +14,7 @@ Configurazione del kernel e del caricamento dell'applicazione.
 
 Comandi Artisan disponibili per creare Controller, Repository, Providers, Transformer file 
 
-![](.github/Microservice-lumen-image.jpg)
+![](https://github.com/FabrizioCafolla/microservice-lumen/blob/master/.github/Microservice-lumen-image.jpg)
 
 ### Logica
 Come illustrato dall'immagine sovrastante il framework basato su Lumen implementa vari servizi e una logica molto semplice ma funzionale per la corretta programmazione di REST API. Quando all'applicazione viene effettuata request il comportamento base:
