@@ -1,37 +1,16 @@
-**_Microservice Lumen_** implements various packages for managing different areas. The `.env` is a very
-important file that contains configurations of used packages.
+Iniziamo con il dire che il framework Microservice Lumen è basto sul framework lumen e che aggiunge ad esso tutte quelle funzioni necessari per lo sviluppo di REST API. Vi auguriamo un buon uso, e se non trovate alcune funzioni necessaria faccelo sapere.
+ 
+## Providers
+**Manager**: è il provider principale che si occupa di gestire il caricamento degli altri service provider, questo lo fa attraverso il file config/providers.php che all'interno ha tre array(globale,locale,produzione), contenente key => value dove la chiave è semplicemente l'identificativo e la value che conterrà il path del provider da registrare.
 
-**app/bootstrap.php**
+**Core**: è il provider che regola il core di _"Microservice Lumen"_ occupandosi della registrazione dei Providers dipendeti, la registrazione dei Services implementati, il caricamento delle configurazioni e degli alias, e dei middleware.
 
-Is predisposed to register Service Providers that allow to use every Microservice Lumen's
-functionality
+**Auth**: è il provider che permette l'avvio dei servizi di autenticazione registrando il provider di Tymon JWT, il servizio di Auth implementato ad-hoc, le configurazioni, gli alias e il middleware.
 
-Dingo's service registration + JWT for routes auth 
-`$app->register(App\Providers\AuthServiceProvider::class);`
+**App**: è un provider vuoto che consigliamo di utilizzare per gestire la registrazione di nuovi service container, le nuove config etc..
 
-JWT package provider
-`$app->register(Tymon\JWTAuth\Providers\LumenServiceProvider::class);`
+Come aggiungere un nuovo provider, lanciare il comando `php artisan create:provider` una volta creato copiare la stringa del path e aggiungerla in config/providers.php nell'array che si desidera.
 
-Filesystem usage provider
-`$app->register(Illuminate\Filesystem\FilesystemServiceProvider::class);`
+## Packages
 
-Dingo package provider
-`$app->register(Dingo\Api\Provider\LumenServiceProvider::class);`
-
-Microservice Lumen base services registration
-`$app->register(App\Providers\AppServiceProvider::class);`
-
-**Important**:  if you have to add new services, add them into `AppServiceProvider`, unless there is a need for a logic
-split. 
-
-Furthermore imports needed configurations to make the system functional and middleware registration.
-
-**routes/web.php**
-
-Route management is delegated to [dingo/api](https://github.com/dingo/api) packet that allows through intuitive modules to create
-versioned routes, middleware, names etc.. In addition it offers functions for response handling,
-and transform (function then used through ApiService)
-
-**app/Helpers/Alias**
-
-This file contains aliases for managing class Facades and is loaded by `compose.json` into the pre-autoload
+## Routes
