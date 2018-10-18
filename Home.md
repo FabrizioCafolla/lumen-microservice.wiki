@@ -16,7 +16,7 @@
 
 `docker-compose exec app php artisan jwt:secret`
 
-Microservice Lume [API Documentation](https://fabriziocafolla.com/microservice-lumen/docs/)
+Microservice Lumen [API Documentation](https://fabriziocafolla.com/microservice-lumen/docs/)
  
 ### Index
 1. [Logic behind "Microservice Lumen"](https://github.com/FabrizioCafolla/microservice-lumen/wiki/Logic-behind-%22microservice-lumen%22)
