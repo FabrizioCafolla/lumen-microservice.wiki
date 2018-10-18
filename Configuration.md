@@ -12,5 +12,20 @@ Iniziamo con il dire che il framework Microservice Lumen è basto sul framework 
 Come aggiungere un nuovo provider, lanciare il comando `php artisan create:provider` una volta creato copiare la stringa del path e aggiungerla in config/providers.php nell'array che si desidera.
 
 ## Packages
+I pacchetti installati via composer sono per la gestione dell'app nulla vieta la rimozione(ma sicuramente potrebbe comportare dei malfunzionamenti), i seguenti:
+
+`"dingo/api"` gestione delle rotte, auth, e helpers tools
+
+`"league/flysystem"` gestione filesystem e storage
+
+`"tymon/jwt-auth"` gestione auth with JWT
+
+`"spatie/laravel-permission"` gestione permessi e ruoli
+
+`"monolog/monolog"` gestione dei Log di sistema
+
+`"aws/aws-sdk-php-laravel"`gestione aws tools
+
+`"fabrizio-cafolla/lumen-cache-service"` gestione della cache File e Redis (richiama a sua volta `"illuminate/redis"` e `"predis/predis"`)
 
 ## Routes
