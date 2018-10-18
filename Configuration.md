@@ -29,3 +29,4 @@ I pacchetti installati via composer sono per la gestione dell'app nulla vieta la
 `"fabrizio-cafolla/lumen-cache-service"` gestione della cache File e Redis (richiama a sua volta `"illuminate/redis"` e `"predis/predis"`)
 
 ## Routes
+Le rotte predefinite sono quelle di Auth, per la gestione viene utilizzato Dingo, segui la [documentazione](https://github.com/dingo/api/wiki/Creating-API-Endpoints) per la creazione delle rotte
