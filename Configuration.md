@@ -14,8 +14,6 @@ Come aggiungere un nuovo provider, lanciare il comando `php artisan create:provi
 ## Packages
 I pacchetti installati via composer sono per la gestione dell'app nulla vieta la rimozione(ma sicuramente potrebbe comportare dei malfunzionamenti), i seguenti:
 
-`"dingo/api"` gestione delle rotte, auth, e helpers tools
-
 `"league/flysystem"` gestione filesystem e storage
 
 `"tymon/jwt-auth"` gestione auth with JWT
@@ -27,6 +25,3 @@ I pacchetti installati via composer sono per la gestione dell'app nulla vieta la
 `"aws/aws-sdk-php-laravel"`gestione aws tools
 
 `"fabrizio-cafolla/lumen-cache-service"` gestione della cache File e Redis (richiama a sua volta `"illuminate/redis"` e `"predis/predis"`)
-
-## Routes
-Le rotte predefinite sono quelle di Auth, per la gestione viene utilizzato Dingo, segui la [documentazione](https://github.com/dingo/api/wiki/Creating-API-Endpoints) per la creazione delle rotte
