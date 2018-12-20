@@ -1,20 +1,20 @@
-### Start code
+### Let's go
+**Develop env**
+    
+    cp .env.docker .env
+    docker-compose build
+    docker-compose up -d
+    /*only first time*/
+    chmod +x ./setup.sh
+    ./setup.sh
+    
+**prod env**
 
-`cd /microservice-lumen`
+    docker build --tag microservice-lumen .
+    docker run -d -p 9000:9000 --name name-of-container -it microservice-lumen /bin/bash
 
-`docker run --rm -v $(pwd):/app composer install` (if you use composer docker container)
-
-`docker-compose build`
-
-`docker-compose up -d`
-
-`cp .env.example .env` (for lumen configuration)
-
-`docker-compose exec app php artisan migrate`
-
-`docker-compose exec app php artisan db:seed`
-
-`docker-compose exec app php artisan jwt:secret`
+    /*or pull container from dockergub (tagname: develop or latest)*/
+    docker pull fabriziocaf/microservice-lumen:tagname
 
 Microservice Lumen [API Documentation](https://fabriziocafolla.com/microservice-lumen/docs/)
  
